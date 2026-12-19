@@ -4,8 +4,8 @@
 
 ### Data Engineer | Azure Databricks | Microsoft Fabric | PySpark | Python | SQL
 <br/>
-<a href="https://www.linkedin.com/in/rajupatel07/"></a>
-</a> <a href="https://v0-raju-portfolio.vercel.app/"></a>
+<a href="https://www.linkedin.com/in/rajupatel07/">  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</a> <a href="https://v0-raju-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/> </a>
 
 
 I'm a Data Engineer focused on building reliable, scalable data solutions and end-to-end data pipelines that transform raw data into meaningful business insights.
