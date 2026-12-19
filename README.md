@@ -1,23 +1,16 @@
-<div align="center">
+<img align="right" width="300" src="https://raw.githubusercontent.com/rajupatel07/rajupatel07/main/assets/data_eng_banner.jpg" alt="Data Engineer banner" />
 
-👋 Hi, I'm Raju Patel
+# Hi, I'm Raju Patel 👋
 
-Modern Data Engineer · Azure Databricks · Microsoft Fabric
-
-Building scalable data platforms and transforming raw data into analytics-ready solutions.
-
+### Data Engineer | Azure Databricks | Microsoft Fabric | PySpark | Python | SQL
 <br/>
+<a href="https://www.linkedin.com/in/rajupatel07/"></a>
+</a> <a href="https://v0-raju-portfolio.vercel.app/"></a>
 
-<a href="https://www.linkedin.com/in/rajupatel07/">   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> <a href="https://github.com/rajupatel07">   <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> </a> <a href="https://v0-raju-portfolio.vercel.app/">   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/> </a>
 
+I'm a Data Engineer focused on building reliable, scalable data solutions and end-to-end data pipelines that transform raw data into meaningful business insights.
 
-</div>
-
-🚀 About Me
-
-I'm a Data Engineer based in the United Kingdom, currently working at Quantix IT, with a focus on building reliable, scalable and maintainable data solutions.
-
-My work revolves around designing end-to-end data pipelines, implementing modern Lakehouse architectures, and developing reusable data engineering components.
+My experience and hands-on projects cover data ingestion, ETL/ELT development, incremental data processing, dimensional modelling, workflow orchestration and analytics-ready data solutions.
 
 I enjoy working across the data engineering lifecycle — from ingestion and orchestration to transformation, modelling and analytics.
 
@@ -33,195 +26,123 @@ I enjoy working across the data engineering lifecycle — from ingestion and orc
 
 🔹 Interested in modern data platforms, cloud engineering and scalable architectures
 
-🛠️ Technology Stack
+---
+
+## 🛠️ Tech Stack
+
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Databricks SQL](https://img.shields.io/badge/Databricks%20SQL-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta%20Lake-0078D4?style=for-the-badge&logo=delta&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-5C2D91?style=for-the-badge&logo=microsoft&logoColor=white)
+![Azure Cosmos DB](https://img.shields.io/badge/Azure%20Cosmos%20DB-5C2D91?style=for-the-badge&logo=azurefunctions&logoColor=white)
+![Amazon S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazons3&logoColor=white)
+![Unity Catalog](https://img.shields.io/badge/Unity%20Catalog-FF3621?style=for-the-badge&logo=unity&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+<details open>
+<summary><b>📄 Full Technical Skills</b></summary>
+
+**Programming & Querying:** Python · PySpark · SQL
+
+**Data Engineering:** ETL / ELT Pipelines · Incremental Data Loading · Delta Lake · SCD functions · Delta Lake MERGE Operations · Medallion Architecture (Bronze, Silver, Gold)
+
+**Platforms & Cloud:** Azure Databricks · Microsoft Fabric · Microsoft Azure · Azure Cosmos DB · Amazon S3 · Unity Catalog · SQL Server
+
+**Data Modelling & Analytics:** Star Schema · Fact and Dimension Tables · Dimensional Modelling · Historical Snapshots · Power BI
+
+**Orchestration & DevOps:** Databricks Jobs · Declarative Automation Bundles · Workflow Orchestration · Git · CI/CD
+
+</details open>
+
+---
+
+## 🚀 Data Engineering Projects
+
+### ✈️ 1. [Flights Data Engineering](https://github.com/rajupatel07/flightsDE)
+**`Azure Databricks · PySpark · Delta Lake · Auto Loader · Lakeflow Spark Declarative Pipelines · AUTO CDC · SQL`**
+
+- Implemented incremental data ingestion using Databricks Auto Loader.
+- Developed declarative data pipelines using Lakeflow Spark Declarative Pipelines.
+- Implemented Bronze, Silver and Gold layers following the Medallion Architecture.
+- Applied AUTO CDC and SCD Type 1 concepts to manage incremental data changes.
+- Used Unity Catalog for data governance and organisation.
+- Developed parameter-driven ingestion and transformation workflows
+- Created curated Gold-layer datasets for downstream analytics.
+
+### 🚗 2. [Car Sales Data Engineering](https://github.com/rajupatel07/carSalesDE)
+**`Azure Data Factory · azure sql database · Star Schema · Unity Catalog · Azure Data Lake Storage Gen2`**
+
+- Developed data ingestion pipelines using Azure Data Factory.
+- Implemented full and incremental data loading strategies.
+- Used watermark-based incremental ingestion to process newly available records.
+- Stored raw data in Azure Data Lake Storage Gen2.
+- Developed PySpark transformations using Azure Databricks.
+- Designed dimensional models and Gold-layer star schemas.
+- Used Unity Catalog for data governance.
+
+### 🚕 3. [NYC Taxi Data Engineering](https://github.com/rajupatel07/nycTaxiDE)
+**`Azure Data Factory · PySpark · Delta Lake · SQL · Serverless Compute · Unity Catalog · Medallion Architecture`**
+
+- Implemented data ingestion from NYC Taxi and Limousine Commission public datasets.
+- Used Azure Data Factory HTTP activities for data ingestion and orchestration.
+- Stored raw datasets in Azure Data Lake Storage Gen2.
+- Configured Unity Catalog storage credentials and external locations.
+- Developed PySpark transformations for data cleansing, enrichment and processing.
+- Implemented a Medallion Architecture using Bronze, Silver and Gold layers.
+- Created curated Delta Lake Gold tables for downstream analytical workloads.
+- Used Databricks serverless compute for data processing.
+
+### 📦 4. [Retail Data Platform](https://github.com/rajupatel2386/retail-data-platform)
+**`Azure Databricks · PySpark · Delta Lake · Azure Cosmos DB · SQL Server · Amazon S3 · Git`**
+
+- Designed a multi-source data platform integrating data from Azure Cosmos DB, SQL Server and Amazon S3.
+- Implemented a Bronze–Silver–Gold Medallion Architecture using Delta Lake.
+- Built configuration-driven PySpark ETL pipelines.
+- Implemented SCD Type 1 updates using Delta Lake MERGE operations.
+- Developed analytics-ready fact and dimension tables following dimensional modelling principles.
+- Applied Git-based CI/CD practices and managed secrets through Databricks Scopes.
+
+---
+
+## 💼 Professional Experience
+
+| Role | Company | Period |
+| --- | --- | --- |
+| Data Engineer | **Quantix IT** · London, UK | May 2025 – Present |
+| Software Developer | Viva Software Solutions Pvt. Ltd. | Jan 2024 – Jan 2025 |
+| Frontend Developer | Josho IT Solution Company | Dec 2020 – Apr 2021 |
+
+**Data Engineer — Quantix IT** · *May 2025 – Present | London, United Kingdom*
+
+Working with data engineering solutions involving:
+- End-to-end ETL/ELT pipelines and multi-source data integration.
+- Medallion Architecture and Delta Lake.
+- Implemented incremental processing and idempotent reruns using load tracking.
+- Databricks Jobs, workflow orchestration and Git-based CI/CD.
+- Built reusable Delta Lake MERGE utilities and configuration-driven Gold-layer transformations.
+- Ingested 60,000+ records from the Companies House REST API covering 20 UK companies, with pagination, authentication, rate-limit recovery and targeted retries.
 
-<div align="center">
+**Software Developer — Viva Software Solutions Pvt. Ltd.** · *Jan 2024 – Jan 2025*
 
-Programming & Query Languages
+- Developed and maintained 7 production websites including vivacollege.org, vivaapplied.org, vivaarch.org, and vivapharmacy.org, serving thousands of users with 99.9% uptime.
+- Engineered full-stack solutions using C#, ASP.NET, JavaScript, and SQL, implementing responsive frontend interfaces and robust backend architectures.
+- Managed end-to-end web hosting operations and server infrastructure, optimizing load times by 30% through efficient resource allocation and caching strategies.
+- Designed and optimized SQL databases ensuring data integrity, implementing normalization and indexing strategies that improved query performance by 40%
+- Collaborated with cross-functional teams to gather requirements, debug critical issues, and deploy scalable solutions following agile methodologies
 
-<img src="https://skillicons.dev/icons?i=python,cs,js" alt="Programming languages"/>
+**Frontend Developer — Josho IT Solution Company** · *Dec 2020 – Apr 2021*
 
-<img src="https://img.shields.io/badge/PySpark-FDEE21?style=for-the-badge&logo=apachespark&logoColor=black" alt="PySpark"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+- Created responsive frontend web pages using HTML5, CSS3, JavaScript, and jQuery, ensuring cross-browser compatibility and mobile responsiveness.
+- Maintained and enhanced existing websites by debugging code, improving UI/UX elements, and implementing new features based on client feedback.
+- Contributed to 25% improvement in user experience metrics through optimized page layouts and interactive components.
 
-Cloud & Data Platforms
-
-<img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure"/>
-<img src="https://img.shields.io/badge/Azure%20Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Azure Databricks"/>
-<img src="https://img.shields.io/badge/Microsoft%20Fabric-742774?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Fabric"/>
-<img src="https://img.shields.io/badge/Azure%20Data%20Factory-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Data Factory"/>
-
-Data Engineering
-
-<img src="https://img.shields.io/badge/Delta%20Lake-00ADD8?style=for-the-badge&logo=delta&logoColor=white" alt="Delta Lake"/>
-<img src="https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Apache Spark"/>
-<img src="https://img.shields.io/badge/Unity%20Catalog-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Unity Catalog"/>
-<img src="https://img.shields.io/badge/ETL%20%2F%20ELT-365E9D?style=for-the-badge" alt="ETL ELT"/>
-<img src="https://img.shields.io/badge/Medallion%20Architecture-Bronze%20%7C%20Silver%20%7C%20Gold-CD9B45?style=for-the-badge" alt="Medallion Architecture"/>
-
-Tools & Practices
-
-<img src="https://skillicons.dev/icons?i=git,github,azure" alt="Tools"/>
-
-<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI CD"/>
-<img src="https://img.shields.io/badge/Databricks%20Workflows-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks Workflows"/>
-<img src="https://img.shields.io/badge/Dimensional%20Modelling-5B8C5A?style=for-the-badge" alt="Dimensional Modelling"/>
-
-</div>
-
-🏗️ Featured Data Engineering Projects
-
-A selection of hands-on projects demonstrating data ingestion, orchestration, transformation, Lakehouse architecture and analytics-ready data modelling.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-✈️ Flights Data Engineering
-
-Modern streaming and declarative pipeline architecture
-
-Auto Loader for data ingestion
-
-Lakeflow Spark Declarative Pipelines
-
-Bronze, Silver and Gold layers
-
-AUTO CDC for SCD Type 1
-
-Unity Catalog integration
-
-Parameter-driven fact and dimension modelling
-
-Tech: Databricks · PySpark · Delta Lake · Unity Catalog
-
-</td>
-<td width="50%" valign="top">
-
-🚗 Car Sales Data Engineering
-
-End-to-end Azure data pipeline
-
-Azure Data Factory orchestration
-
-Full and watermark-based incremental ingestion
-
-ADLS Gen2 data storage
-
-PySpark transformations
-
-Delta Lake implementation
-
-SCD Type 1 and dimensional modelling
-
-Tech: Azure Data Factory · ADLS Gen2 · Databricks · PySpark
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-📊 AdventureWorks Data Engineering
-
-Metadata-driven data ingestion framework
-
-Configuration-driven ADF pipelines
-
-JSON-based pipeline configuration
-
-Lookup, ForEach and Copy activities
-
-ADLS Gen2 integration
-
-Databricks and PySpark transformations
-
-Synapse Serverless SQL
-
-Tech: Azure Data Factory · ADLS Gen2 · Databricks · Synapse
-
-</td>
-<td width="50%" valign="top">
-
-🚕 NYC Taxi Data Engineering
-
-Cloud-based public transportation data platform
-
-NYC TLC public dataset ingestion
-
-ADF HTTP activities and orchestration
-
-Unity Catalog storage credentials
-
-PySpark cleansing and enrichment
-
-Bronze, Silver and Gold architecture
-
-Curated Delta Lake Gold tables
-
-Tech: Azure Data Factory · ADLS Gen2 · Databricks · Delta Lake
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-Explore the source code
-
-<a href="https://github.com/rajupatel07/flightsDE">
-  <img src="https://img.shields.io/badge/Flights-181717?style=for-the-badge&logo=github" alt="Flights repository"/>
-</a>
-<a href="https://github.com/rajupatel07/carSalesDE">
-  <img src="https://img.shields.io/badge/Car%20Sales-181717?style=for-the-badge&logo=github" alt="Car Sales repository"/>
-</a>
-<a href="https://github.com/rajupatel07/adventureWorksDEProj">
-  <img src="https://img.shields.io/badge/AdventureWorks-181717?style=for-the-badge&logo=github" alt="AdventureWorks repository"/>
-</a>
-<a href="https://github.com/rajupatel07/nycTaxiDE">
-  <img src="https://img.shields.io/badge/NYC%20Taxi-181717?style=for-the-badge&logo=github" alt="NYC Taxi repository"/>
-</a>
-
-</div>
-
-💼 Professional Experience
-
-Data Engineer | Quantix IT
-
-May 2025 – Present · United Kingdom
-
-Working on data engineering solutions involving Azure Databricks, PySpark, Delta Lake, Databricks SQL and Power BI.
-
-Selected contributions:
-
-Developed metadata-driven ingestion and configuration-driven ETL components.
-
-Built reusable Delta Lake MERGE utilities and configuration-driven Gold-layer transformations.
-
-Ingested 60,000+ records from the Companies House REST API covering 20 UK companies, with pagination, authentication, rate-limit recovery and targeted retries.
-
-Developed workforce analytics processing with historical snapshots, handling 8,000+ rows across five daily snapshots.
-
-Implemented incremental processing and idempotent reruns using load tracking.
-
-Built data models and pipeline outputs to support downstream Power BI reporting.
-
-Software Developer | Viva Software Solutions Pvt. Ltd.
-
-January 2024 – January 2025
-
-Developed and maintained multiple websites.
-
-Worked with backend databases and website hosting operations.
-
-Contributed to application maintenance and web development.
-
-Frontend Developer | Josho IT Solution Company
-
-December 2020 – April 2021
-
-Developed new frontend pages and maintained existing websites.
-
-Contributed to user experience and website maintenance.
+---
 
 📈 GitHub Activity
 
@@ -235,30 +156,29 @@ Contributed to user experience and website maintenance.
 
 </div>
 
-🎓 Education
+---
 
-MSc Data Science
-Coventry University · January 2025 – January 2026
+## 🎓 Education
 
-BSc Information Technology
-University of Mumbai · December 2020 – March 2024
+- **Master's Degree in Data Science** — Coventry University *(Jan 2025 – Jan 2026)*
+- **Bachelor of Science in Information Technology (BSc IT)** — University of Mumbai *(Dec 2020 – Mar 2024)*
+- **Viva College** — Intermediate (12th)
 
-🎯 Areas of Interest
+---
 
-Modern Data Engineering · Lakehouse Architecture · Cloud Data Platforms · Data Pipeline Automation · Metadata-Driven Engineering · Big Data Processing · Analytics Engineering
+## 💡 Professional Interests
 
-🤝 Let's Connect
+`Modern Data Engineering` `Cloud Data Platforms` `Scalable ETL/ELT Pipelines` `Data Warehousing & Dimensional Modelling` `Incremental Data Processing` `Data Architecture` `Business Intelligence & Analytics`
 
-I'm always interested in connecting with data professionals, discussing modern data platforms, and exploring opportunities to build impactful data solutions.
+---
 
-<div align="center">
+## 📫 Connect With Me
 
-<a href="https://www.linkedin.com/in/rajupatel07/">   <img src="https://img.shields.io/badge/LinkedIn-Raju%20Patel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> <a href="https://github.com/rajupatel07">   <img src="https://img.shields.io/badge/GitHub-rajupatel07-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> </a> <a href="https://v0-raju-portfolio.vercel.app/">   <img src="https://img.shields.io/badge/Portfolio-Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/> </a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rajupatel07)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rajupatel2386@gmail.com)
 
-<br/><br/>
+---
 
-⭐ Thanks for visiting my profile!
 
-Building data solutions, one pipeline at a time.
+---
 
-</div>
