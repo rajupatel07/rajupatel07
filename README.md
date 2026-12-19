@@ -118,7 +118,7 @@ I enjoy working across the data engineering lifecycle — from ingestion and orc
 | Software Developer | Viva Software Solutions Pvt. Ltd. | Jan 2024 – Jan 2025 |
 | Frontend Developer | Josho IT Solution Company | Dec 2020 – Apr 2021 |
 
-**Data Engineer — Quantix IT** · *May 2025 – Present | London, United Kingdom*
+🏬**Data Engineer — Quantix IT** · *May 2025 – Present | London, United Kingdom*
 
 Working with data engineering solutions involving:
 - End-to-end ETL/ELT pipelines and multi-source data integration.
@@ -128,7 +128,7 @@ Working with data engineering solutions involving:
 - Built reusable Delta Lake MERGE utilities and configuration-driven Gold-layer transformations.
 - Ingested 60,000+ records from the Companies House REST API covering 20 UK companies, with pagination, authentication, rate-limit recovery and targeted retries.
 
-**Software Developer — Viva Software Solutions Pvt. Ltd.** · *Jan 2024 – Jan 2025*
+🏬**Software Developer — Viva Software Solutions Pvt. Ltd.** · *Jan 2024 – Jan 2025*
 
 - Developed and maintained 7 production websites including vivacollege.org, vivaapplied.org, vivaarch.org, and vivapharmacy.org, serving thousands of users with 99.9% uptime.
 - Engineered full-stack solutions using C#, ASP.NET, JavaScript, and SQL, implementing responsive frontend interfaces and robust backend architectures.
@@ -136,7 +136,7 @@ Working with data engineering solutions involving:
 - Designed and optimized SQL databases ensuring data integrity, implementing normalization and indexing strategies that improved query performance by 40%
 - Collaborated with cross-functional teams to gather requirements, debug critical issues, and deploy scalable solutions following agile methodologies
 
-**Frontend Developer — Josho IT Solution Company** · *Dec 2020 – Apr 2021*
+🏬**Frontend Developer — Josho IT Solution Company** · *Dec 2020 – Apr 2021*
 
 - Created responsive frontend web pages using HTML5, CSS3, JavaScript, and jQuery, ensuring cross-browser compatibility and mobile responsiveness.
 - Maintained and enhanced existing websites by debugging code, improving UI/UX elements, and implementing new features based on client feedback.
