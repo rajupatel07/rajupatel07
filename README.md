@@ -50,9 +50,9 @@ I enjoy working across the data engineering lifecycle — from ingestion and orc
 
 **Programming & Querying:** Python · PySpark · SQL
 
-**Data Engineering:** ETL / ELT Pipelines · Incremental Data Loading · Delta Lake · SCD functions · Delta Lake MERGE Operations · Medallion Architecture (Bronze, Silver, Gold)
+**Data Engineering:** ETL / ELT Pipelines · Incremental Data Loading · Delta Lake · SCD functions · Delta Lake MERGE Operations · Medallion Architecture
 
-**Platforms & Cloud:** Azure Databricks · Microsoft Fabric · Microsoft Azure · Azure Cosmos DB · Amazon S3 · Unity Catalog · SQL Server
+**Platforms & Cloud:** Azure Databricks · Microsoft Fabric · Microsoft Azure · Azure Cosmos DB · Amazon S3 · Unity Catalog · SQL Server · Azure Data Factory
 
 **Data Modelling & Analytics:** Star Schema · Fact and Dimension Tables · Dimensional Modelling · Historical Snapshots · Power BI
 
