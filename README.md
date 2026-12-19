@@ -10,9 +10,6 @@ Building scalable data platforms and transforming raw data into analytics-ready 
 
 <a href="https://www.linkedin.com/in/rajupatel07/">   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/> </a> <a href="https://github.com/rajupatel07">   <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/> </a> <a href="https://v0-raju-portfolio.vercel.app/">   <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/> </a>
 
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=rajupatel07&style=flat-square&color=blueviolet" alt="Profile views"/>
 
 </div>
 
